@@ -1,0 +1,40 @@
+ Got to the project path
+ open the git bash on the project path
+
+ >/f/Java_Techie_code/Springboot_Java_Techie/Java_Techie_Video_springboot/kubernate_video/code/helm-demo
+
+Sysnc kubernet and docker
+
+> eval $(minikube docker-env)
+
+build the docker image
+>docker build -t helm-app:4.0 .
+
+docker images details
+>docker images
+
+create the helm chart
+
+>helm create helm-demo-chart
+
+> helm list
+
+run the helm
+
+
+>helm install myapp-chart helm-demo-chart
+myapp-chart-customname
+
+helm-demo-chart --- helm Name
+
+check the pod details
+>kubectl get all
+> kubectl get pods
+
+service name
+
+> kubectl get svc
+
+getting ip address
+
+> minikube service  myapp-chart-helm-demo-chart --url
